@@ -1,0 +1,76 @@
+﻿Caso,Resultado esperado,Resultado observado,Estado,Defecto,Observaciones
+TC-003,SAVE15 exige un subtotal de al menos 100.,"Al pasar de 112 a 84, mantuvo el descuento de 15.",FAIL,BUG-006,Total con retiro de 69.
+TC-004,FREESHIP solo bonifica el envío por mensajero.,También bonificó el envío exprés.,FAIL,BUG-007,Al quitar el cupón volvió a costar 25.
+TC-005,Quitar FREESHIP debe restablecer el costo del envío.,"Con mensajero, el total pasó de 18 a 8 y volvió a 18 al retirar el cupón.",PASS,—,Un cartucho de 8.
+TC-006,Permitir un solo cupón por pedido.,Con FREESHIP activo no apareció otro campo para cupones.,PASS,—,Se agregó otro producto.
+TC-007,Rechazar un código desconocido sin alterar el total.,INVALID123 devolvió «Código promocional no encontrado».,PASS,—,Subtotal de 257 sin cambios.
+TC-008,Descontar un importe fijo de 15 desde 100.,"Con SAVE15, 100 quedó en 85 y 108 quedó en 93.",PASS,—,Descuento fijo.
+TC-009,Rechazar SAVE15 si el carrito inicial no llega a 100.,La tienda rechazó SAVE15 sobre un subtotal de 92.,PASS,—,Sin cupón previo.
+TC-010,Revalidar SAVE15 después de vaciar el carrito.,Al agregar un artículo de 8 se descontaron 8. El total quedó en 0.,FAIL,BUG-006,Carrito anterior de 100.
+TC-011,Impedir la acumulación de códigos en carrito y pago.,No apareció un segundo campo. La tienda rechazó los códigos combinados.,PASS,—,"TREK10 restó 11,70 sobre 117."
+TC-012,Identificar SUMMER24 como caducado.,El sistema indicó que no encontró el código.,FAIL,BUG-008,Mismo aviso que en TC-007.
+TC-013,Excluir de TREK10 los artículos en oferta.,"La multiherramienta rebajada pasó de 69 a 62,10.",FAIL,BUG-009,Oferta previa.
+TC-014,Aplicar TREK10 solo a los artículos elegibles.,"El carrito mixto de 77 quedó en 69,30 en lugar de 76,20.",FAIL,BUG-009,"Solo correspondía descontar 0,80."
+TC-015,"Aplicar SAVE15 al subtotal elegible, incluso con ofertas.",Al subtotal de 326 se le descontaron 15. El total fue de 311.,PASS,—,"Artículos de 69, 8 y 249."
+TC-016,Bonificar mensajero desde un neto de 150.,"Con SAVE15 y neto de 135, el total fue de 135 en lugar de 145.",FAIL,BUG-010,"Sin cupón, 150 y 142 dieron los totales correctos."
+TC-017,Cobrar 10 por mensajero si el neto es 149.,El envío fue gratuito y el total quedó en 149 en lugar de 159.,FAIL,BUG-010,SAVE15 restó 15 sobre 164.
+TC-018,Bonificar mensajero con neto de 150.,"Al aplicar SAVE15 sobre 165, el envío fue gratuito y el total quedó en 150.",PASS,—,Nueve unidades de paracord y un termo.
+TC-019,Exigir + y de 10 a 15 dígitos en el teléfono.,Rechazó 9 dígitos. Aceptó 10 y 15. Guardó un pedido con 16.,FAIL,BUG-011,Se verificó el detalle del pedido.
+TC-020,Exigir 5 o 6 dígitos en el código postal.,Guardó pedidos con 4 y 5 dígitos. El campo aceptó 6 y rechazó 7.,FAIL,BUG-012,Con 6 solo se probó el campo.
+TC-021,Admitir una ciudad de 2 a 50 caracteres.,Rechazó 1 y 51. Aceptó pedidos con 2 y 50 caracteres.,PASS,—,Alcance verificado: límites. —
+TC-022,Aceptar nombres de entre 2 y 30 caracteres.,Rechazó 1 y 31 caracteres. Aceptó 2 y 30.,PASS,—,Alcance verificado: límites. Solo longitud.
+TC-023,Evitar correos duplicados sin distinguir mayúsculas.,Rechazó el correo duplicado y la variante en mayúsculas.,PASS,—,Alcance verificado: muestra. Repetición en TC-059.
+TC-024,"Exigir usuario, arroba y dominio.","Rechazó correos sin usuario, sin arroba y sin dominio.",PASS,—,Alcance verificado: muestra. TC-063 repitió el caso sin arroba.
+TC-025,Aceptar claves de 8 a 20 caracteres.,Rechazó 7 y aceptó 8 y 20. También permitió el alta con 21. La clave acortada falló al ingresar.,FAIL,BUG-014,Repetición en TC-061.
+TC-026,Exigir al menos una letra y un dígito.,Rechazó las claves solo numéricas y las formadas solo por letras.,PASS,—,—
+TC-027,Exigir que ambas claves coincidan.,Indicó que las claves no coincidían al cambiar un carácter.,PASS,—,Repetición en TC-062.
+TC-028,Exigir la aceptación de las condiciones.,Sin marcar la casilla bloqueó el registro. Al marcarla permitió crear la cuenta.,PASS,—,—
+TC-029,Iniciar sesión al completar el registro.,La cuenta quedó activa sin volver a pedir las credenciales.,PASS,—,—
+TC-030,Conciliar los 64 productos con las ocho categorías.,Los contadores sumaron 63. La diferencia persistió al cambiar el orden.,HALLAZGO,—,Causa sin determinar.
+TC-031,Mostrar solo artículos disponibles al activar el filtro.,El filtro excluyó un termo agotado y redujo la lista de 8 a 7.,PASS,—,Alcance verificado: muestra. 52 resultados en la vista general.
+TC-032,Buscar por nombre e indicar si no hay coincidencias.,«Termo» devolvió 6 resultados y «Taza» incluyó la taza de viaje.,PASS,—,Alcance verificado: muestra. «XYZ999» devolvió cero resultados.
+TC-033,"Ordenar por precio, nombre, valoración y popularidad.","En orden ascendente, un artículo rebajado a 9 quedó detrás de otro de 12.",HALLAZGO,—,Falta definir el precio de referencia.
+TC-034,Aceptar rangos enteros inclusivos.,"El producto de 8 apareció entre 8 y 9, pero no entre 8 y 8.",FAIL,BUG-015,Rechazó rangos invertidos y decimales.
+TC-035,Combinar categorías.,La lista incluyó artículos de las dos categorías seleccionadas.,PASS,—,Alcance verificado: muestra. Termos y Tiendas.
+TC-036,Mantener filtros y orden al buscar.,«Termo» quitó los filtros y cambió el orden a Popularidad.,FAIL,BUG-016,6 resultados.
+TC-037,Mostrar 12 artículos por página salvo en la última.,"Se contaron 12, 11, 11, 11, 11 y 3 tarjetas en las seis páginas.",FAIL,BUG-017,59 frente a 64 anunciadas.
+TC-038,Conservar la selección al volver de una ficha.,"Se mantuvieron Solo en stock, Valoración y la página 2.",PASS,—,Regreso con el navegador.
+TC-039,Pedir acceso al invitado y volver al catálogo.,Al agregar al carrito pidió iniciar sesión y luego volvió al catálogo.,PASS,—,Página 2 con filtro de stock.
+TC-040,Pedir acceso para usar deseos y volver al origen.,Al pulsar el corazón pidió iniciar sesión.,HALLAZGO,—,Ejecución parcial: Retorno al origen sin verificar.
+TC-041,Actualizar el contador al quitar un artículo.,El contador quedó en 1 hasta recargar o navegar.,FAIL,BUG-018,El artículo se eliminó.
+TC-042,Una reseña por usuario y producto. De 10 a 500 caracteres y de 1 a 5 estrellas.,Rechazó 8 caracteres y la falta de estrellas. Aceptó 10 caracteres con una estrella.,HALLAZGO,—,Ejecución parcial: Falta verificar los espacios externos.
+TC-043,Mostrar la cantidad y la media con un decimal.,"Mostró dos reseñas y una media de 5,0.",PASS,—,Alcance verificado: visual. Solo se verificó el formato.
+TC-044,Mantener la sesión al reabrir la pestaña.,La cuenta siguió activa al abrir la tienda de nuevo.,PASS,—,Sin cerrar sesión.
+TC-045,Editar el nombre y conservar fijo el correo.,El nuevo nombre persistió. El correo no era editable.,PASS,—,Alcance verificado: con nota. La cabecera tardó en cambiar.
+TC-046,Validar los campos al cambiar de clave.,Rechazó 7 caracteres y 8 sin dígito. Aceptó una clave válida.,HALLAZGO,—,Ejecución parcial: Ver también TC-074 y TC-075.
+TC-047,Separar por cuenta el carrito y la lista de deseos.,"Al salir se ocultaron los contadores. Otra cuenta no vio los productos. Al volver, ambos marcaban 1.",PASS,—,Alcance verificado: muestra. Sin verificar el detalle al volver.
+TC-048,Agregar al carrito desde la lista de deseos.,La tienda de campaña pasó al carrito. El contador subió de 1 a 2.,PASS,—,Precio de USD 249.
+TC-049,Actualizar el contador al eliminar desde la lista.,La lista quedó vacía y la cabecera siguió en 1.,FAIL,BUG-018,Se corrigió al ir al carrito.
+TC-050,"Mostrar número, fecha, total y estado en orden descendente.",El historial mostró pedidos en varios estados.,HALLAZGO,—,Ejecución parcial: Sin verificar todos los campos ni el orden.
+TC-051,Mostrar el historial del pedido con fecha y hora.,Se vio la secuencia desde el pago pendiente hasta la entrega.,PASS,—,Alcance verificado: muestra. —
+TC-052,Cancelar antes del envío y restituir una unidad.,RB-10017 quedó cancelado. El stock siguió en 60 en lugar de 61.,FAIL,BUG-003,Se desconoce el stock previo a la compra.
+TC-053,Impedir la cancelación tras la entrega.,La tienda impidió cancelar un pedido entregado.,PASS,—,BUG-002 se da en estado Enviado.
+TC-054,Conservar la moneda USD en cinco idiomas.,Los importes coincidieron en español e inglés.,HALLAZGO,—,El símbolo $ no prueba otra moneda.
+TC-055,Mantener legible el carrito a 360 px de ancho.,Se cortaron los importes en una vista de 360 × 800 px.,FAIL,BUG-020,Menú y filtros operativos.
+TC-056,Ver el formulario de pago a 360 px.,"Se vieron los campos, el envío, el total de USD 98,20 y el botón.",PASS,—,Alcance verificado: visual. Sin confirmar el pedido.
+TC-057,Ignorar mayúsculas y espacios externos.,«TERMO» con espacios devolvió 6 resultados.,PASS,—,Alcance verificado: muestra. Ver límites en TC-079 y TC-081.
+TC-058,Usar un error genérico de inicio de sesión.,El aviso varió según si el correo no existía o la clave era errónea.,FAIL,BUG-021,—
+TC-060,Avisar al salir de un campo obligatorio vacío.,El formulario vacío mostró avisos en los campos obligatorios.,HALLAZGO,—,Ejecución parcial: Momento del aviso sin verificar.
+TC-064,Crear un solo pedido por compra.,Solo figuró el pedido RB-10023 por USD 24.,PASS,—,Alcance verificado: muestra. Las capturas no acreditan el doble clic.
+TC-065,Respetar el stock y permitir corregir la cantidad.,Con 2 disponibles acumuló 4. Bloqueó el pago y la reducción a 3.,FAIL,BUG-022,Permitió escribir 2 y bajar de 3 a 2.
+TC-066,Validar los 16 dígitos de la tarjeta.,Rechazó entradas de 15 y 17 dígitos.,PASS,—,Pedido RB-10015.
+TC-067,Exigir un código de seguridad de tres dígitos.,Rechazó códigos de 2 y 4 dígitos e indicó la longitud requerida.,PASS,—,—
+TC-068,Aceptar la tarjeta de prueba con y sin espacios.,Aceptó ambas variantes y agrupó los dígitos de a cuatro.,PASS,—,Según el registro.
+TC-069,Rechazar una tarjeta vencida.,El simulador indicó que la tarjeta había caducado.,PASS,—,—
+TC-070,Actualizar el estado al aprobar el pago.,"El estado pasó a «Pagado, en preparación».",PASS,—,Pedido RB-10015.
+TC-071,Impedir agregar un producto agotado desde su ficha.,La ficha indicó «Agotado» y deshabilitó la opción de agregar.,PASS,—,Anillo de cinta de nailon.
+TC-072,Ignorar espacios externos en un cupón.,"TREK10 con espacios restó 8,90 sobre una mochila de 89. El total fue de 80,10.",PASS,—,No se midió la cantidad de espacios.
+TC-073,Aceptar una nueva contraseña de 20 caracteres.,Se pudo iniciar sesión con la nueva contraseña.,PASS,—,Máximo permitido.
+TC-074,Rechazar una contraseña de 21 caracteres al cambiarla.,Aceptó el cambio y permitió ingresar con la nueva clave.,FAIL,BUG-014,Un carácter por encima del límite.
+TC-075,Rechazar el cambio si la clave actual es incorrecta.,Confirmó el cambio y permitió ingresar con la nueva clave.,FAIL,BUG-023,Cuenta de prueba.
+TC-076,Exigir al menos una letra en la nueva clave.,La tienda rechazó una contraseña formada por ocho dígitos.,PASS,—,—
+TC-077,Exigir sesión para publicar una reseña.,La tienda pidió iniciar sesión al usuario invitado.,PASS,—,—
+TC-078,Rechazar una reseña que solo contiene espacios.,El formulario indicó que el texto era obligatorio.,PASS,—,—
+TC-079,Bloquear la búsqueda de un carácter.,"Al pulsar la lupa, el catálogo pidió al menos dos caracteres.",PASS,—,—
+TC-080,Mostrar cero resultados si no hay coincidencias.,La consulta «zzzzzz» devolvió cero productos.,PASS,—,—
+TC-081,Filtrar el catálogo desde dos caracteres.,La consulta «zz» mostró los 64 productos.,FAIL,BUG-024,También se informaron 64 con «mu» y «te».
