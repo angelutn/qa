@@ -1,35 +1,35 @@
-# API Testing con Python
+# API Testing | Python y Requests
 
-Ejercicios de práctica de pruebas de API utilizando Python, la biblioteca `requests` y la API pública JSONPlaceholder.
+Ejercicios prácticos de pruebas de API sobre **JSONPlaceholder**, utilizando Python y la biblioteca `requests`.
 
 ## Objetivos
 
-- Realizar solicitudes HTTP GET.
-- Verificar códigos de estado HTTP.
-- Validar la estructura y el contenido de respuestas JSON.
-- Comprobar cantidades e identificadores de registros.
-- Detectar campos ausentes o vacíos mediante una validación negativa.
+- Enviar solicitudes HTTP GET.
+- Verificar códigos de estado.
+- Validar estructura y contenido de respuestas JSON.
+- Comprobar cantidades e identificadores.
+- Practicar validaciones negativas con datos de prueba controlados.
 
 ## Ejercicios
 
-### 1. Consulta y validaciones de publicaciones
+### 1. Consulta de publicaciones
 
-Archivo: `test_api_get_posts.py`
+Archivo: [`test_api_get_posts.py`](test_api_get_posts.py)
 
-Realiza una solicitud GET al endpoint `/posts` y comprueba:
+Consulta el endpoint `/posts` y realiza comprobaciones sobre:
 
-- Código de respuesta HTTP 200.
-- Recepción de 100 publicaciones.
-- Identificadores esperados en las primeras cinco publicaciones.
-- Longitud mínima del título de una publicación.
+- Código HTTP 200.
+- Cantidad de 100 publicaciones.
+- Identificadores de los primeros registros.
+- Longitud del título de una publicación.
 
-### 2. Validación de títulos vacíos
+### 2. Simulación de título vacío
 
-Archivo: `test_api_validacion_titulos.py`
+Archivo: [`test_api_validacion_titulos.py`](test_api_validacion_titulos.py)
 
-Realiza una solicitud GET y recorre las primeras diez publicaciones para detectar títulos vacíos.
+El ejercicio obtiene publicaciones y modifica **en memoria** el título del registro con índice 6 para simular un dato inválido. Luego recorre los primeros diez registros y comprueba que se detecte exactamente un título vacío.
 
-**Aclaración sobre el alcance:** el ejercicio modifica intencionalmente el título del registro con índice 6 en la respuesta recibida (`datos[6]["title"] = ""`). Esto simula un dato inválido para practicar la validación. No demuestra que JSONPlaceholder entregue realmente ese título vacío ni modifica los datos del servidor.
+**Importante:** la modificación es local, sobre la respuesta cargada en Python. No modifica JSONPlaceholder ni demuestra que el servidor entregue un título vacío.
 
 ## Tecnologías
 
@@ -37,25 +37,20 @@ Realiza una solicitud GET y recorre las primeras diez publicaciones para detecta
 - Requests
 - HTTP / REST
 - JSON
-- Aserciones (`assert`)
+- Aserciones de Python
 
-## Ejecución
+## Instalación y ejecución
 
-Instalar la dependencia:
+Desde esta carpeta:
 
 ```bash
 python -m pip install requests
-```
-
-Ejecutar cada ejercicio desde esta carpeta:
-
-```bash
 python test_api_get_posts.py
 python test_api_validacion_titulos.py
 ```
 
-Se requiere conexión a Internet para consultar JSONPlaceholder.
+Se necesita conexión a Internet para consultar JSONPlaceholder.
 
 ## Alcance
 
-Estos archivos corresponden a ejercicios de formación y práctica de API Testing. No representan experiencia laboral ni una suite profesional de automatización.
+Son ejercicios de formación y práctica de API Testing. Se presentan como scripts ejecutables de Python, no como una suite profesional ni como experiencia laboral en QA.
