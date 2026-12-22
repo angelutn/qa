@@ -33,6 +33,16 @@ Ejercicio de diseño y ejecución de pruebas funcionales sobre una aplicación d
 
 [Ver informe y casos de prueba](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
 
+### 4. API Testing | Python y Requests
+Ejercicios de pruebas de API sobre JSONPlaceholder.
+
+- Solicitudes HTTP GET.
+- Validación de códigos de estado y respuestas JSON.
+- Comprobación de cantidades, identificadores y contenido.
+- Detección de campos vacíos mediante un escenario negativo simulado.
+
+[Ver ejercicios, código y documentación](03-API-Testing-Python/)
+
 ## Herramientas y conocimientos
 
 - **Testing:** testing funcional manual, casos de prueba, pruebas positivas y negativas, regresión, reporte de defectos y evidencias.
