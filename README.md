@@ -1,37 +1,48 @@
-# Portfolio QA | Angel Novo
+# Angel Novo | QA Tester Junior
 
-## Perfil profesional
+Portfolio de proyectos de **Quality Assurance**, con foco en testing funcional manual y automatización inicial.
 
-QA Tester Junior en formación, orientado al testing funcional manual y a la automatización de pruebas. Desarrollo habilidades en diseño de casos de prueba, ejecución, identificación y documentación de defectos, análisis de resultados y generación de evidencias.
+Estoy desarrollando mi perfil como QA Tester Junior. Trabajo sobre diseño y ejecución de casos de prueba, validación de resultados, identificación y documentación de defectos y automatización de flujos web con Python y Playwright.
 
-Busco mi primera oportunidad profesional en Quality Assurance para aportar capacidad analítica, atención al detalle y compromiso con la calidad del software.
+**Objetivo profesional:** incorporarme a un equipo de QA como Tester Trainee o Junior y seguir creciendo en calidad de software.
 
-## Proyectos
+## Proyectos destacados
 
-### 1. Testing Manual – Realbugz / Online Store
-Proyecto de pruebas funcionales sobre una tienda web. Incluye informe QA, matriz de pruebas y evidencias de defectos.
+### 1. Realbugz / Online Store | Testing manual
+Proyecto principal de testing funcional sobre una tienda web de práctica.
 
-[Ver portfolio Realbugz](02-Portfolio-QA-Manual-Realbugz/)
+- Casos y matriz de pruebas.
+- Ejecución y análisis de resultados.
+- Registro y documentación de defectos.
+- Evidencias asociadas a los hallazgos.
 
-### 2. Testing Manual – Calculadora de Windows
-Práctica de diseño y ejecución de casos de prueba funcionales sobre la calculadora de Windows.
+[Ver proyecto, informe y evidencias](02-Portfolio-QA-Manual-Realbugz/)
 
-[Ver proyecto Calculadora](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
+### 2. DemoQA | Automatización
+Automatización de un formulario web utilizando Python y Playwright.
 
-### 3. QA Automation – DemoQA
-Automatización de un formulario web con Python y Playwright. Incluye script, informe y video de evidencia.
+- Interacción con campos y controles.
+- Selección de opciones y carga de archivo.
+- Envío del formulario y validación de confirmación.
+- Código, documentación y evidencia de la práctica.
 
-[Ver proyecto DemoQA](QA-Automation/DemoQA/)
+[Ver código y documentación](QA-Automation/DemoQA/)
 
-## Herramientas
+### 3. Calculadora de Windows | Testing manual
+Ejercicio de diseño y ejecución de pruebas funcionales sobre una aplicación de escritorio.
 
-- Testing funcional manual
-- Python
-- Playwright
-- Postman
-- Git y GitHub
-- Visual Studio Code
+[Ver informe y casos de prueba](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
 
-## Objetivo profesional
+## Herramientas y conocimientos
 
-Desarrollarme como QA Tester Junior o Trainee, participando en equipos de calidad de software y continuando mi formación en testing manual y automatización.
+- **Testing:** testing funcional manual, casos de prueba, pruebas positivas y negativas, regresión, reporte de defectos y evidencias.
+- **Automatización:** Python y Playwright.
+- **API testing:** Postman y Python Requests, en formación y práctica.
+- **Herramientas de trabajo:** Git, GitHub y Visual Studio Code.
+
+## Sobre este portfolio
+
+Los proyectos publicados corresponden a prácticas de formación y trabajo sobre aplicaciones de prueba. La documentación presenta el alcance y los resultados registrados en cada ejercicio. No se atribuye experiencia laboral en QA que todavía no haya sido adquirida.
+
+---
+[GitHub: angelutn](https://github.com/angelutn)
