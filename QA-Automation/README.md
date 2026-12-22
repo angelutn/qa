@@ -1,10 +1,15 @@
 # QA Automation
 
-Sección de proyectos de automatización de pruebas.
+Proyectos de automatización de pruebas web con Python y Playwright.
 
-## Proyecto disponible
+## Proyectos
 
-### DemoQA – Form Automation
-Automatización funcional de un formulario web utilizando Python y Playwright.
+### DemoQA | Form Automation
+Automatización funcional de un formulario web, con código, documentación e evidencia de práctica.
 
-[Ver proyecto, código e informe](DemoQA/)
+[Ver proyecto DemoQA](DemoQA/)
+
+### SauceDemo | E-commerce workflow
+Automatización de inicio de sesión, validación de catálogo y operaciones del carrito. Incluye pruebas con pytest, dependencias y workflow de GitHub Actions.
+
+[Ver proyecto SauceDemo](SauceDemo/)
