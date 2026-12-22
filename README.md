@@ -1,70 +1,47 @@
-# Angel Novo | QA Tester Junior
+# Ángel Novo | QA Tester Trainee / Junior
 
-Portfolio de proyectos de **Quality Assurance**, con foco en testing funcional manual, automatización web y pruebas de API.
+Portfolio profesional de proyectos prácticos de **Quality Assurance**, orientado a testing funcional manual, automatización web y pruebas de API.
 
-Estoy desarrollando mi perfil como QA Tester Junior. Trabajo sobre diseño y ejecución de casos de prueba, validación de resultados, identificación y documentación de defectos y automatización de flujos web y API.
+Busco incorporarme a un equipo como **QA Tester Trainee, QA Manual Junior o QA funcional Junior**. Presento prácticas propias con alcance, casos de prueba, resultados, defectos y evidencias.
 
-**Objetivo profesional:** incorporarme a un equipo de QA como Tester Trainee o Junior y seguir creciendo en calidad de software.
+> Los proyectos son prácticas de portfolio y formación. No representan experiencia laboral formal en un puesto de QA.
 
-## Proyectos destacados
+## Currículum
 
-### 1. Realbugz / Online Store | Testing manual
-Proyecto de testing funcional sobre una tienda web de práctica.
+- [Ver CV completo — Ángel Antonio Novo](CV/CV_Angel_Novo_QA.md)
 
-- Casos y matriz de pruebas.
-- Ejecución y análisis de resultados.
-- Registro y documentación de defectos.
-- Evidencias asociadas a los hallazgos.
+## Proyectos
 
-[Ver proyecto, informe y evidencias](02-Portfolio-QA-Manual-Realbugz/)
+| Proyecto | Área | Qué podés revisar |
+|---|---|---|
+| [Realbugz / Online Store](02-Portfolio-QA-Manual-Realbugz/) | Testing manual | Alcance, matriz de casos, informe, defectos y evidencias |
+| [SauceDemo](QA-Automation/SauceDemo/) | Automatización web | Python, Playwright, pytest, login, catálogo y carrito |
+| [DemoQA](QA-Automation/DemoQA/) | Automatización web | Formulario, interacción con controles, carga de archivo y evidencia |
+| [API Testing](03-API-Testing-Python/) | Pruebas de API | HTTP GET, JSON, códigos de estado y validaciones |
+| [Calculadora Windows](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/) | Testing manual | Casos funcionales y resultados |
 
-### 2. DemoQA | Automatización con Python y Playwright
-Automatización funcional de un formulario web.
+## Competencias y herramientas
 
-- Interacción con campos y controles.
-- Selección de opciones y carga de archivo.
-- Envío del formulario y validación de confirmación.
-- Código, documentación y evidencia de la práctica.
+- **Testing manual:** análisis funcional, diseño y ejecución de casos, pruebas positivas y negativas, regresión, registro de defectos y evidencias.
+- **Automatización:** Python y Playwright; práctica con pytest.
+- **API:** Postman y Python Requests.
+- **Herramientas:** Git, GitHub y Visual Studio Code.
+- **Integración continua:** GitHub Actions en el proyecto SauceDemo.
 
-[Ver proyecto DemoQA](QA-Automation/DemoQA/)
+## Organización del repositorio
 
-### 3. SauceDemo | Automatización con Python y Playwright
-Pruebas automatizadas sobre el inicio de sesión, catálogo y carrito de compras.
+- `01-Testing-Manual/`: ejercicios de testing funcional manual.
+- `02-Portfolio-QA-Manual-Realbugz/`: proyecto principal de testing manual.
+- `03-API-Testing-Python/`: ejercicios de pruebas de API.
+- `QA-Automation/`: prácticas de automatización web.
+- `CV/`: currículum profesional.
 
-- Validación del acceso y de los seis productos del catálogo.
-- Incorporación de productos al carrito.
-- Eliminación de un producto y verificación de cantidades.
-- Ejecución con pytest y Chromium.
-- Workflow de GitHub Actions para integración continua.
+## Perfil y contacto
 
-[Ver proyecto SauceDemo](QA-Automation/SauceDemo/)
+**Nombre:** Ángel Antonio Novo  
+**Ubicación:** Laferrere, Buenos Aires, Argentina  
+**Correo:** novoutn@gmail.com  
+**Teléfono:** +54 9 11 3165 6497  
+**GitHub:** [github.com/angelutn](https://github.com/angelutn)
 
-### 4. API Testing | Python y Requests
-Ejercicios de pruebas de API sobre JSONPlaceholder.
-
-- Solicitudes HTTP GET.
-- Validación de códigos de estado y respuestas JSON.
-- Comprobación de cantidades, identificadores y contenido.
-- Detección de campos vacíos mediante un escenario negativo simulado.
-
-[Ver ejercicios, código y documentación](03-API-Testing-Python/)
-
-### 5. Calculadora de Windows | Testing manual
-Ejercicio de diseño y ejecución de pruebas funcionales sobre una aplicación de escritorio.
-
-[Ver informe y casos de prueba](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
-
-## Herramientas y conocimientos
-
-- **Testing:** testing funcional manual, diseño de casos, pruebas positivas y negativas, regresión, reporte de defectos y evidencias.
-- **Automatización:** Python, Playwright y pytest.
-- **API testing:** Postman y Python Requests, en formación y práctica.
-- **Herramientas de trabajo:** Git, GitHub y Visual Studio Code.
-- **Integración continua:** GitHub Actions, aplicada al proyecto SauceDemo.
-
-## Sobre este portfolio
-
-Los proyectos publicados corresponden a prácticas de formación y trabajo sobre aplicaciones de prueba. La documentación presenta el alcance y los resultados registrados en cada ejercicio. No se atribuye experiencia laboral en QA que todavía no haya sido adquirida.
-
----
-[GitHub: angelutn](https://github.com/angelutn)
+Estoy orientado a oportunidades QA Trainee / Junior, con interés en testing funcional, automatización inicial y soporte técnico IT.
