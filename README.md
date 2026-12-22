@@ -1,10 +1,14 @@
-# Angel Novo | QA Tester Trainee / Junior
+# Ángel Novo | QA Tester Trainee / Junior
 
-Portfolio de proyectos prácticos de **Quality Assurance**, orientado a testing funcional manual, automatización web y pruebas de API.
+Portfolio profesional de proyectos prácticos de **Quality Assurance**, orientado a testing funcional manual, automatización web y pruebas de API.
 
-Mi objetivo es incorporarme a un equipo de QA como **QA Tester Trainee o Junior**. En este repositorio presento ejercicios de formación: qué evalué, cómo ejecuté las pruebas, qué resultados observé y qué herramientas utilicé.
+Busco incorporarme a un equipo como **QA Tester Trainee, QA Manual Junior o QA funcional Junior**. Presento prácticas propias con alcance, casos de prueba, resultados, defectos y evidencias.
 
-> Los proyectos son prácticas de portfolio. No representan experiencia laboral formal en un puesto de QA.
+> Los proyectos son prácticas de portfolio y formación. No representan experiencia laboral formal en un puesto de QA.
+
+## Currículum
+
+- [Ver CV completo — Ángel Antonio Novo](CV/CV_Angel_Novo_QA.md)
 
 ## Proyectos
 
@@ -24,15 +28,20 @@ Mi objetivo es incorporarme a un equipo de QA como **QA Tester Trainee o Junior*
 - **Herramientas:** Git, GitHub y Visual Studio Code.
 - **Integración continua:** GitHub Actions en el proyecto SauceDemo.
 
-## Cómo está organizado
+## Organización del repositorio
 
 - `01-Testing-Manual/`: ejercicios de testing funcional manual.
 - `02-Portfolio-QA-Manual-Realbugz/`: proyecto principal de testing manual.
 - `03-API-Testing-Python/`: ejercicios de pruebas de API.
 - `QA-Automation/`: prácticas de automatización web.
+- `CV/`: currículum profesional.
 
-## Contacto y objetivo
+## Perfil y contacto
 
-Busco oportunidades **QA Tester Trainee, QA Manual Junior o QA funcional Junior**, donde pueda aportar capacidad analítica, atención al detalle, documentación clara y experiencia previa en tecnología y educación técnica.
+**Nombre:** Ángel Antonio Novo  
+**Ubicación:** Laferrere, Buenos Aires, Argentina  
+**Correo:** novoutn@gmail.com  
+**Teléfono:** +54 9 11 3165 6497  
+**GitHub:** [github.com/angelutn](https://github.com/angelutn)
 
-**GitHub:** [angelutn](https://github.com/angelutn)
+Estoy orientado a oportunidades QA Trainee / Junior, con interés en testing funcional, automatización inicial y soporte técnico IT.
