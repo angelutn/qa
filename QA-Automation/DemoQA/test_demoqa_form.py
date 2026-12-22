@@ -1,6 +1,5 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
-import time
 
 UPLOAD_FILE = Path(__file__).parent / "test-data" / "upload.txt"
 
@@ -43,7 +42,7 @@ def run():
                 state_option = page.locator(f"#react-select-3-option-{i}")
                 state_name = state_option.inner_text()
                 state_option.click()
-                print(f"\\n--- Estado seleccionado: {state_name} ---")
+                print(f"\n--- Estado seleccionado: {state_name} ---")
                 expect(page.locator("#state")).to_contain_text(state_name)
 
                 page.locator("#city").click()
