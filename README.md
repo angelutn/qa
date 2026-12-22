@@ -1,15 +1,15 @@
 # Angel Novo | QA Tester Junior
 
-Portfolio de proyectos de **Quality Assurance**, con foco en testing funcional manual y automatización inicial.
+Portfolio de proyectos de **Quality Assurance**, con foco en testing funcional manual, automatización web y pruebas de API.
 
-Estoy desarrollando mi perfil como QA Tester Junior. Trabajo sobre diseño y ejecución de casos de prueba, validación de resultados, identificación y documentación de defectos y automatización de flujos web con Python y Playwright.
+Estoy desarrollando mi perfil como QA Tester Junior. Trabajo sobre diseño y ejecución de casos de prueba, validación de resultados, identificación y documentación de defectos y automatización de flujos web y API.
 
 **Objetivo profesional:** incorporarme a un equipo de QA como Tester Trainee o Junior y seguir creciendo en calidad de software.
 
 ## Proyectos destacados
 
 ### 1. Realbugz / Online Store | Testing manual
-Proyecto principal de testing funcional sobre una tienda web de práctica.
+Proyecto de testing funcional sobre una tienda web de práctica.
 
 - Casos y matriz de pruebas.
 - Ejecución y análisis de resultados.
@@ -18,20 +18,26 @@ Proyecto principal de testing funcional sobre una tienda web de práctica.
 
 [Ver proyecto, informe y evidencias](02-Portfolio-QA-Manual-Realbugz/)
 
-### 2. DemoQA | Automatización
-Automatización de un formulario web utilizando Python y Playwright.
+### 2. DemoQA | Automatización con Python y Playwright
+Automatización funcional de un formulario web.
 
 - Interacción con campos y controles.
 - Selección de opciones y carga de archivo.
 - Envío del formulario y validación de confirmación.
 - Código, documentación y evidencia de la práctica.
 
-[Ver código y documentación](QA-Automation/DemoQA/)
+[Ver proyecto DemoQA](QA-Automation/DemoQA/)
 
-### 3. Calculadora de Windows | Testing manual
-Ejercicio de diseño y ejecución de pruebas funcionales sobre una aplicación de escritorio.
+### 3. SauceDemo | Automatización con Python y Playwright
+Pruebas automatizadas sobre el inicio de sesión, catálogo y carrito de compras.
 
-[Ver informe y casos de prueba](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
+- Validación del acceso y de los seis productos del catálogo.
+- Incorporación de productos al carrito.
+- Eliminación de un producto y verificación de cantidades.
+- Ejecución con pytest y Chromium.
+- Workflow de GitHub Actions para integración continua.
+
+[Ver proyecto SauceDemo](QA-Automation/SauceDemo/)
 
 ### 4. API Testing | Python y Requests
 Ejercicios de pruebas de API sobre JSONPlaceholder.
@@ -43,12 +49,18 @@ Ejercicios de pruebas de API sobre JSONPlaceholder.
 
 [Ver ejercicios, código y documentación](03-API-Testing-Python/)
 
+### 5. Calculadora de Windows | Testing manual
+Ejercicio de diseño y ejecución de pruebas funcionales sobre una aplicación de escritorio.
+
+[Ver informe y casos de prueba](01-Testing-Manual/Calculadora-Windows/Casos-de-prueba/)
+
 ## Herramientas y conocimientos
 
-- **Testing:** testing funcional manual, casos de prueba, pruebas positivas y negativas, regresión, reporte de defectos y evidencias.
-- **Automatización:** Python y Playwright.
+- **Testing:** testing funcional manual, diseño de casos, pruebas positivas y negativas, regresión, reporte de defectos y evidencias.
+- **Automatización:** Python, Playwright y pytest.
 - **API testing:** Postman y Python Requests, en formación y práctica.
 - **Herramientas de trabajo:** Git, GitHub y Visual Studio Code.
+- **Integración continua:** GitHub Actions, aplicada al proyecto SauceDemo.
 
 ## Sobre este portfolio
 
