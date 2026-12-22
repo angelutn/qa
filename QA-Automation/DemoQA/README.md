@@ -1,95 +1,53 @@
+# DemoQA – Form Test Automation
 
-# DemoQA - Form Test Automation
+## Descripción
 
-## Project Overview
+Proyecto de práctica de automatización funcional de un formulario web utilizando Python y Playwright.
 
-Functional web test automation using Python and Playwright to validate the DemoQA practice form.
+## Aplicación bajo prueba
 
-## Technologies
+https://demoqa.com/automation-practice-form
+
+## Tecnologías
 
 - Python
 - Playwright
 - Visual Studio Code
-- Windows 11
-- GitHub
+- Git y GitHub
 
-## Application Under Test
+## Cobertura documentada
 
-https://demoqa.com/automation-practice-form
+- Interacción con campos del formulario.
+- Selección de género y fecha de nacimiento.
+- Selección de materias y pasatiempos.
+- Carga de archivo de prueba.
+- Selección de estado y ciudad.
+- Envío del formulario y verificación del modal de confirmación.
 
-## Test Case: QA-AUTO-001
+## Archivos
 
-### Objective
+- `test_demoqa_form.py`: script de automatización.
+- `test-data/upload.txt`: archivo utilizado para probar la carga.
+- `DemoQA_Form_Automation.pdf`: informe del ejercicio.
+- `DemoQA_Automation_Evidence.mp4`: video de evidencia.
 
-Validate the automated completion and submission of the practice form.
-
-### Test Coverage
-
-- Form field interactions.
-- Gender selection.
-- Date of birth selection.
-- Subject selection.
-- File upload.
-- State and city selection.
-- Form submission.
-- Confirmation modal verification.
-
-## State and City Coverage
-
-| State | Cities |
-|---|---|
-| NCR | Delhi, Gurgaon, Noida |
-| Uttar Pradesh | Agra, Lucknow, Merrut |
-| Haryana | Karnal, Panipat |
-| Rajasthan | Jaipur, Jaiselmer |
-
-**Total coverage: 4 states and 10 cities.**
-
-## Installation
+## Instalación
 
 ```bash
 pip install playwright
-python -m playwright install
+python -m playwright install chromium
 ```
 
-## Test Execution
+## Ejecución
+
+Desde esta carpeta:
 
 ```bash
 python test_demoqa_form.py
 ```
 
-## Test Results
+El script utiliza un archivo de prueba incluido en el repositorio, por lo que no depende de una ruta personal de Windows.
 
-| Validation | Result |
-|---|---|
-| Form completion | PASS |
-| State selection | PASS |
-| City selection | PASS |
-| Form submission | PASS |
-| Confirmation modal displayed | PASS |
+## Resultados
 
-**Overall observed result: PASS**
-
-Results are supported by video evidence and terminal output. Individual code assertions have not been independently verified.
-
-## Project Evidence
-
-- Python automation script.
-- PDF test report.
-- Video recording.
-- Terminal execution log.
-
-## Skills Demonstrated
-
-- QA Automation
-- Functional Testing
-- Web Testing
-- Test Documentation
-- Evidence Collection
-- Test Result Reporting
-
-## Author
-
-Angel
-
-QA Testing | Manual Testing | Test Automation
+El PDF y el video documentan la ejecución registrada. El script debe volver a ejecutarse en un entorno local para confirmar su funcionamiento con la versión actual del sitio DemoQA; no se afirma una ejecución nueva con esta actualización del repositorio.

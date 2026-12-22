@@ -1,20 +1,13 @@
 # Testing Manual
 
-## Proyecto: DemoQA – Practice Form
+Esta sección reúne ejercicios de testing funcional manual.
 
-### Descripción
-Proyecto de práctica de testing manual sobre un formulario web.
+## Proyecto: Calculadora de Windows
 
-### Objetivo
-Evaluar el funcionamiento del formulario, verificar sus validaciones y documentar los resultados de las pruebas.
+Práctica de diseño y ejecución de casos de prueba sobre la calculadora de Windows. La documentación presenta los escenarios evaluados y sus resultados.
 
-### Alcance
-- Validación de campos obligatorios.
-- Ingreso de datos.
-- Envío del formulario.
-- Comportamiento ante campos incompletos.
+[Consultar informe y documentación](Calculadora-Windows/Casos-de-prueba/)
 
-### Herramientas
-- DemoQA
-- Google Chrome
-- GitHub
+## Proyecto Realbugz
+
+El portfolio principal de testing manual de la tienda Online Store se encuentra en [02-Portfolio-QA-Manual-Realbugz](../02-Portfolio-QA-Manual-Realbugz/).
