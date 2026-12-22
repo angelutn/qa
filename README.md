@@ -42,6 +42,6 @@ Busco incorporarme a un equipo como **QA Tester Trainee, QA Manual Junior o QA f
 **Ubicación:** Laferrere, Buenos Aires, Argentina  
 **Correo:** novoutn@gmail.com  
 **Teléfono:** +54 9 11 3165 6497  
-**GitHub:** [github.com/angelutn](https://github.com/angelutn)
+**GitHub:** [[github.com/angelutn](https://github.com/angelutn)](https://github.com/angelutn/qa)
 
 Estoy orientado a oportunidades QA Trainee / Junior, con interés en testing funcional, automatización inicial y soporte técnico IT.
