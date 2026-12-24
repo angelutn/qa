@@ -54,8 +54,8 @@ def test_add_six_products_and_remove_one_from_cart(page: Page):
     expect(add_buttons).to_have_count(6)
 
     # Agregar los seis productos
-    for button in add_buttons.all():
-        button.click()
+       for _ in range(6):
+            add_buttons.first.click()
 
     # Verificar cantidad en el carrito
     cart_badge = page.locator(".shopping_cart_badge")
