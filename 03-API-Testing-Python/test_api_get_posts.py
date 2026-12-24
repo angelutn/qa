@@ -2,10 +2,10 @@ import requests
 
 url = "https://jsonplaceholder.typicode.com/posts"
 
-respuesta = requests.get(url)
+respuesta = requests.get(url, timeout=15)
 
 print("Código HTTP:", respuesta.status_code)
-print(respuesta.json())
+assert respuesta.status_code == 200, "Se esperaba HTTP 200"
 
 datos = respuesta.json()
 
@@ -16,17 +16,13 @@ for publicacion in datos[:5]:
 
 print("Cantidad de publicaciones:", len(datos))
 
-assert respuesta.status_code == 200
-assert len(datos) == 100
+assert len(datos) == 100, "Se esperaban 100 publicaciones"
 
-print("TEST APROBADO")
+for posicion in range(5):
+    assert datos[posicion]["id"] == posicion + 1, (
+        f"Se esperaba el id {posicion + 1} en la posición {posicion}"
+    )
 
-assert datos[0]["id"] == 1
-assert datos[1]["id"] == 2
-assert datos[2]["id"] == 3
-assert datos[3]["id"] == 4
-assert datos[4]["id"] == 5
+assert len(datos[9]["title"]) > 4, "El título de la publicación 10 es muy corto"
 
-print("Las primeras cinco publicaciones son correctas")
-
-assert len(datos[9]["title"]) > 4
+print("TEST APROBADO: 200, 100 publicaciones, primeros cinco IDs correctos y título válido")
