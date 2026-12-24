@@ -48,7 +48,7 @@ TC-048,Agregar al carrito desde la lista de deseos.,La tienda de campaña pasó 
 TC-049,Actualizar el contador al eliminar desde la lista.,La lista quedó vacía y la cabecera siguió en 1.,FAIL,BUG-018,Se corrigió al ir al carrito.
 TC-050,"Mostrar número, fecha, total y estado en orden descendente.",El historial mostró pedidos en varios estados.,HALLAZGO,—,Ejecución parcial: Sin verificar todos los campos ni el orden.
 TC-051,Mostrar el historial del pedido con fecha y hora.,Se vio la secuencia desde el pago pendiente hasta la entrega.,PASS,—,Alcance verificado: muestra. —
-TC-052,Cancelar antes del envío y restituir una unidad.,RB-10017 quedó cancelado. El stock siguió en 60 en lugar de 61.,FAIL,BUG-003,Se desconoce el stock previo a la compra.
+TC-052,Cancelar antes del envío y restituir una unidad.,RB-10017 quedó cancelado. El stock siguió en 60 en lugar de 61.,HALLAZGO,—,Se desconoce el stock previo a la compra.
 TC-053,Impedir la cancelación tras la entrega.,La tienda impidió cancelar un pedido entregado.,PASS,—,BUG-002 se da en estado Enviado.
 TC-054,Conservar la moneda USD en cinco idiomas.,Los importes coincidieron en español e inglés.,HALLAZGO,—,El símbolo $ no prueba otra moneda.
 TC-055,Mantener legible el carrito a 360 px de ancho.,Se cortaron los importes en una vista de 360 × 800 px.,FAIL,BUG-020,Menú y filtros operativos.
