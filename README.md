@@ -40,8 +40,7 @@ Busco incorporarme a un equipo como **QA Tester Trainee, QA Manual Junior o QA f
 
 **Nombre:** Ángel Antonio Novo  
 **Ubicación:** Laferrere, Buenos Aires, Argentina  
-**Correo:** novoutn@gmail.com  
-**Teléfono:** +54 9 11 3165 6497  
+**Correo:** novoutn@gmail.com   
 **GitHub:** (https://github.com/angelutn/qa)
 
 Estoy orientado a oportunidades QA Trainee / Junior, con interés en testing funcional, automatización inicial y soporte técnico IT.
