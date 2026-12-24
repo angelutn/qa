@@ -1,6 +1,6 @@
 ÁNGEL ANTONIO NOVO
 QA Manual Junior | QA Trainee | Soporte Técnico IT
-Gregorio de Laferrère, Buenos Aires | +54 9 11 3165 6497 | novoutn@gmail.com
+Gregorio de Laferrère, Buenos Aires, novoutn@gmail.com
 Portfolio QA / GitHub: github.com/angelutn/qa
 Perfil Profesional
 Técnico con más de 15 años en soporte IT y diagnóstico de fallas, en transición a Quality Assurance. Practico testing manual, pruebas de API con Postman y Python Requests y automatización web con Python y Playwright en proyectos propios publicados en GitHub. Busco un puesto de QA Tester Trainee, QA Manual Junior o QA Funcional Junior.
