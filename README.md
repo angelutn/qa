@@ -8,7 +8,7 @@ Busco incorporarme a un equipo como **QA Tester Trainee, QA Manual Junior o QA f
 
 ## Currículum
 
-- [Ver CV completo — Ángel Antonio Novo](CV/CV_Angel_Novo_QA.md)
+- [Ver CV completo — Ángel Antonio Novo](CV/CV_ANGEL_NOVO_QA.md)
 
 ## Proyectos
 
