@@ -13,6 +13,7 @@ Técnico con más de 15 años de experiencia en soporte IT, diagnóstico y resol
 
 **Realbugz / Online Store** — Testing manual end-to-end | E-commerce
 - Pruebas funcionales y exploratorias, definición de alcance y matriz de casos de prueba.
+- 75 casos de prueba en la matriz y 22 defectos documentados, 6 de severidad alta.
 - Ejecución, registro de defectos (pasos, resultado esperado/observado, evidencias) e informe final de QA.
 
 **SauceDemo** — Automatización web | CI/CD
